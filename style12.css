@@ -1,0 +1,14 @@
+
+.text{
+    color:black;
+    box-sizing: border-box;
+}
+.mezo{
+   
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.mezo:hover{
+    background-color: black;
+    color: aliceblue;
+}
